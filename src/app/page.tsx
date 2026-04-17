@@ -186,11 +186,11 @@ export default function Home() {
             ● Now live · 2,800+ sellers already growing
           </div>
 
-          <h1 className="text-4xl md:text-8xl font-extrabold leading-tight">
+          <h1 className="text-4xl lg:text-8xl font-extrabold leading-tight">
             Build. Sell. Grow.
           </h1>
 
-          <h2 className="text-4xl md:text-8xl font-extrabold mt-4 gradient-text">
+          <h2 className="text-4xl lg:text-8xl font-extrabold mt-4 gradient-text">
             We Handle the Rest.
           </h2>
 
@@ -210,15 +210,10 @@ export default function Home() {
           </div>
 
           {/* SCROLL INDICATOR */}
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 0.5, y: [-20, 10] }}
-            transition={{ repeat: Infinity, duration: 1 }}
-            className="mt-20 flex flex-col items-center text-gray-400"
-          >
-            <div className="h-10 w-[1.5px] bg-gray-500 mb-2"></div>
-          </motion.div>
-          <p className="text-sm">Scroll to explore</p>
+          <div className="hero-scroll-hint">
+    <div className="scroll-line"></div>
+    Scroll to explore
+  </div>
         </div>
       </section>
 
@@ -305,7 +300,7 @@ export default function Home() {
         </p>
 
         {/* HEADING */}
-        <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">
+        <h2 className="text-3xl lg:text-6xl font-extrabold tracking-tight">
           Up & selling in 3 steps
         </h2>
 
@@ -340,16 +335,12 @@ export default function Home() {
           ].map((item, i) => (
             <div
               key={i}
-              className="group relative rounded-2xl p-[1px] transition-all duration-500"
+              className="group relative rounded-2xl p-[1px] transition-all duration-300 hover:-translate-y-[6px] hover:border-white/10 hover:shadow-[0_20px_60px_rgba(0,0,0,0.4)]"
             >
-              {/* GRADIENT BORDER (VISIBLE ON HOVER) */}
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-blue-500 to-purple-500 opacity-0 group-hover:opacity-100 blur-sm transition duration-500"></div>
+             <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-blue-500 to-blue-500 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+
               {/* CARD */}
-              <div className="relative rounded-2xl bg-[#141720] p-8 h-full border border-gray-800 
-                  transition-all duration-500
-                  group-hover:bg-gradient-to-br group-hover:from-[#111827] group-hover:to-[#1f2937]
-                  group-hover:scale-105
-                ">
+              <div className="relative rounded-2xl bg-[#141720] p-8 h-full transition-all duration-300">
                 {/* BIG NUMBER */}
                 <span className="absolute top-2 right-6 text-7xl font-extrabold text-white/5 group-hover:text-white/10 transition card-font">
                   {item.number}
@@ -379,7 +370,7 @@ export default function Home() {
           <span className="text-blue-500 font-bold tracking-widest text-xs uppercase">
             Everything Included
           </span>
-          <h2 className="text-3xl md:text-6xl font-extrabold tracking-tight">
+          <h2 className="text-3xl lg:text-6xl font-extrabold tracking-tight">
             One platform.<br />
             <span className="text-white/90">Infinite possibilities.</span>
           </h2>
@@ -442,7 +433,7 @@ export default function Home() {
             {features.map((item, index) => (
               <div
                 key={index}
-                className="group relative bg-[#161923] border border-[rgba(255,255,255,0.07)] p-8 rounded-3xl transition-all duration-300 hover:bg-[#16161D] overflow-hidden"
+                className="group relative bg-[#161923] border border-[rgba(255,255,255,0.07)] p-8 rounded-3xl transition-all duration-300 hover:-translate-y-[6px] hover:border-white/10 hover:shadow-[0_20px_60px_rgba(0,0,0,0.4)] overflow-hidden"
               >
                 {/* Icon Container */}
                 <div className="mb-6">
@@ -480,7 +471,7 @@ export default function Home() {
             <span className="text-indigo-500 font-bold tracking-[0.2em] text-xs uppercase">
               Fair & Transparent
             </span>
-            <h2 className="text-3xl md:text-5xl font-black leading-[1] tracking-tighter text-white">
+            <h2 className="text-3xl lg:text-6xl font-black leading-[1] tracking-tighter text-white">
               The commission<br />
               model that<br />
               <span className="gradient-text">
@@ -629,7 +620,7 @@ export default function Home() {
             <span className="text-indigo-500 font-bold tracking-[0.2em] text-xs uppercase block mb-4">
               Real Seller Stories
             </span>
-            <h2 className="text-3xl md:text-7xl font-black text-white leading-tight tracking-tighter">
+            <h2 className="text-3xl lg:text-7xl font-black text-white leading-tight tracking-tighter">
               Results that speak<br />for themselves
             </h2>
           </div>
@@ -639,7 +630,7 @@ export default function Home() {
             {reviews.map((item, i) => (
               <div
                 key={i}
-                className="group relative bg-[#141720] border border-white/5 p-10 rounded-[2.5rem] transition-all duration-500 hover:scale-[1.02] hover:bg-[#15151C]"
+                className="group relative bg-[#141720] border border-white/5 p-10 rounded-[2.5rem] transition-all duration-300 hover:-translate-y-[6px] hover:border-white/10 hover:shadow-[0_20px_60px_rgba(0,0,0,0.4)]"
               >
                 {/* Stars */}
                 <div className="flex gap-1 mb-6">
@@ -678,7 +669,7 @@ export default function Home() {
               Your Empire Starts Here
             </span>
 
-            <h2 className="text-3xl md:text-7xl font-black text-white leading-[0.9] tracking-tighter mb-8">
+            <h2 className="text-4xl lg:text-7xl font-black text-white leading-[0.9] tracking-tighter mb-8">
               Ready to <br />
               <span className="gradient-text">
                 launch your store </span>today?
