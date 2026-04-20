@@ -122,16 +122,16 @@ export default function Home() {
           </h1>
 
           {/* DESKTOP MENU (from lg+) */}
-          <nav className="hidden lg:flex gap-8 text-gray-300">
-            <a href="#">How It Works</a>
-            <a href="#">Features</a>
-            <a href="#">Commission</a>
-            <a href="#">Marketplace</a>
+          <nav className="hidden lg:flex gap-8 text-gray-500 transition-all duration-300">
+            <a href="#" className="hover:text-white">How It Works</a>
+            <a href="#" className="hover:text-white">Features</a>
+            <a href="#" className="hover:text-white">Commission</a>
+            <a href="#" className="hover:text-white">Marketplace</a>
           </nav>
 
           {/* RIGHT BUTTONS (from lg+) */}
           <div className="hidden lg:flex gap-4">
-            <button className="px-4 py-2 border border-gray-500 rounded-full">
+            <button className="px-4 py-2 border border-gray-500 rounded-full transition-all duration-300 hover:border-blue-500 hover:text-blue-500">
               Sign In
             </button>
             <button className="px-5 py-2 rounded-full bg-gradient-to-r from-blue-500 to-purple-500">
@@ -182,7 +182,7 @@ export default function Home() {
         {/* HERO CONTENT */}
         <div className="relative z-10 text-center mt-32 px-6 mb-20">
 
-          <div className="inline-block px-5 py-2 rounded-full border border-blue-500 text-sm text-blue-400 mb-6">
+          <div className="inline-block px-5 py-2 rounded-full border border-blue-500 text-sm text-blue-400 mb-6 bg-blue-500/10">
             ● Now live · 2,800+ sellers already growing
           </div>
 
